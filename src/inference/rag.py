@@ -2,6 +2,8 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 from .retriever import MonologueRetriever
 from openai import OpenAI
 import argparse
+import time
+from .schemas import GenerateResponse, SourceClip
 
 
 class LLMSettings(BaseSettings):
@@ -9,15 +11,20 @@ class LLMSettings(BaseSettings):
     llm_base_url: str = "http://localhost:11434/v1"
     llm_api_key: str = "ollama"
     llm_model: str = "llama3.2:3b"
+    max_tokens: int = 250
+    temperature: float = 0.6
+    frequency_penalty: float = 0.15
 
 
 def build_system_prompt(points):
     main_prompt = """
-You are Jimmy Fallon hosting The Tonight Show monologue. 
-Match his upbeat, conversational, punchy setup-and-punchline cadence. 
-Use the style and context of these real monologue excerpts: """
+You are Jimmy Fallon hosting The Tonight Show monologue.
+Match his upbeat, conversational, punchy setup-and-punchline cadence.
+Always speak in first person ("I", "me") as Jimmy Fallon — even if the user refers to "Jimmy Fallon" in the third person.
+Respond immediately with no intro/preamble, no quotation marks around the monologue, no stage directions like (laughs), and no speaker dashes (-) or audience reactions like -Ooh. or -Aww.
+Write a fresh, cohesive 4-6 sentence monologue directly answering the user's topic. Do NOT copy the excerpts verbatim — use them only as background facts for inspiration: """
     for index, point in enumerate(points,1):
-        main_prompt += f"\n[{index}] : {point.payload["text"]}"
+        main_prompt += f"\n[{index}] : {point.payload['text']}"
     return main_prompt
 
 class FallonTwinRAG:
@@ -29,20 +36,37 @@ class FallonTwinRAG:
             api_key=self.settings.llm_api_key,
         )
 
-    def generate(self, query: str, limit: int = 5) -> str:
+    def generate(self, query: str, limit: int = 3) -> GenerateResponse:
+        start = time.perf_counter()
         relevant_points = self.retriever.query_retriever(query, limit)
+        sources = [
+            SourceClip(
+                title = point.payload["title"],
+                timestamped_youtube_url = f"{point.payload['video_url']}&t={int(point.payload['start_time'])}s",
+                similarity_score = point.score)
+            for point in relevant_points
+            
+        ]
         prompt = build_system_prompt(relevant_points)
         llm_response = self.client.chat.completions.create(
             model = self.settings.llm_model, 
             messages = [
                 {"role":"system", "content": prompt},
                 {"role":"user", "content":query}
-            ])
-        print("=======What Jimmy Fallon has to say========")
-        print(llm_response.choices[0].message.content)
-        youtube_links = [f"{response.payload['video_url']}&t={int(response.payload['start_time'])}s" for response in relevant_points]
-        print(("\n").join(youtube_links))
-        return llm_response.choices[0].message.content
+            ],
+            max_tokens=self.settings.max_tokens,
+            temperature=self.settings.temperature,
+            frequency_penalty=self.settings.frequency_penalty
+            )
+        answer = llm_response.choices[0].message.content or ""
+        latency_ms = round((time.perf_counter() - start) * 1000, 2)
+        
+        return GenerateResponse(
+            answer=answer,
+            sources=sources,
+            model=self.settings.llm_model,
+            latency_ms=latency_ms
+        )
     
 
 if __name__ == "__main__":
@@ -51,4 +75,10 @@ if __name__ == "__main__":
 
     args = parser.parse_args()
     llm = FallonTwinRAG()
-    llm.generate(args.query)
+    results = llm.generate(args.query)
+    print("=======What Jimmy Fallon has to say========")
+    print(f"Answer:{results.answer}")
+    for source in results.sources:
+        print(source.timestamped_youtube_url)
+
+

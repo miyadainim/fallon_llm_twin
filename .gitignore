@@ -1,0 +1,12 @@
+.env
+__pycache__/
+.DS_Store
+.venv/
+545977b0-depth-frame-sheet.jpg
+AGENTS.md
+uv.lock
+/data
+models/
+*.pem
+*.zip
+Modelfile
