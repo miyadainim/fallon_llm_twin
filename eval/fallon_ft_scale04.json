@@ -1,0 +1,378 @@
+{
+  "timestamp_utc": "2027-01-01T04:42:08.878907+00:00",
+  "git_commit": "colab",
+  "config": {
+    "name": "fallon_ft_scale04",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "adapter": "checkpoint-70",
+    "lora_scale": 0.4,
+    "rag_enabled": false,
+    "retrieval_limit": 0,
+    "temperature": 0.0,
+    "max_tokens": 250,
+    "prompt_sha256": "a322f46dbdd4",
+    "dataset_path": "eval/eval_prompts.jsonl",
+    "num_prompts": 15
+  },
+  "summary": {
+    "all": {
+      "count": 15,
+      "errors": 0,
+      "first_person_rate": 1.0,
+      "stage_direction_rate": 0.0,
+      "speaker_dash_rate": 0.4,
+      "in_target_length_rate": 0.067,
+      "avg_sentences": 26.53,
+      "avg_words": 137.5,
+      "avg_retrieval_ms": 0.0,
+      "avg_generation_ms": 23583.6,
+      "avg_total_ms": 23583.6,
+      "leakage_hits": 0
+    },
+    "unseen": {
+      "count": 10,
+      "errors": 0,
+      "first_person_rate": 1.0,
+      "stage_direction_rate": 0.0,
+      "speaker_dash_rate": 0.2,
+      "in_target_length_rate": 0.1,
+      "avg_sentences": 30.5,
+      "avg_words": 140.5,
+      "avg_retrieval_ms": 0.0,
+      "avg_generation_ms": 24286.6,
+      "avg_total_ms": 24286.6,
+      "leakage_hits": 0
+    },
+    "held_out": {
+      "count": 5,
+      "errors": 0,
+      "first_person_rate": 1.0,
+      "stage_direction_rate": 0.0,
+      "speaker_dash_rate": 0.8,
+      "in_target_length_rate": 0.0,
+      "avg_sentences": 18.6,
+      "avg_words": 131.4,
+      "avg_retrieval_ms": 0.0,
+      "avg_generation_ms": 22177.8,
+      "avg_total_ms": 22177.8,
+      "leakage_hits": 0
+    }
+  },
+  "results": [
+    {
+      "id": "u01",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us why people still insist on drinking iced coffee in the middle of winter.",
+      "answer": "I don't know why people insist on drinking iced coffee in the middle of winter, but I do know why they insist on drinking iced coffee in the middle of summer. It's because they think it's a good idea. And I'm like, \"No, it's not a good idea. It's a bad idea. It's a terrible idea. It's a terrible, terrible idea.\" But they're like, \"No, it's a good idea. It's a good idea.\" And I'm like, \"No, it's not a good idea. It's a bad idea. It's a terrible idea. It's a terrible, terrible idea.\" And they're like, \"No, it's a good idea. It's a good idea.\" And I'm like, \"No, it's not a good idea. It's a bad idea. It's a terrible idea. It's a terrible, terrible idea.\" And they're like, \"No, it's a good idea. It's a good idea.\" And I'm like, \"No, it's not a good idea. It's a bad idea. It's a terrible idea. It's a terrible, terrible idea.\" And they're",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 25,
+        "word_count": 165,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 28946.5,
+      "total_ms": 28946.5,
+      "error": null
+    },
+    {
+      "id": "u02",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us about the hilarious struggle of going through airport security.",
+      "answer": "I'm so glad you asked about airport security because I have a great story about it. I was at the airport the other day, and I was trying to get through the TSA line. I had my laptop in my carry-on, and I was like, \"No problem, I got this.\" But then, the TSA agent was like, \"Hey, can I see your laptop?\" I was like, \"Sure, here it is.\" And then he was like, \"Can I open it up?\" I was like, \"Uh, sure.\" And then he was like, \"Can I take a look inside?\" I was like, \"Uh, sure.\" And then he was like, \"Can I take a look at your hard drive?\" I was like, \"Uh, sure.\" And then he was like, \"Can I take a look at your files?\" I was like, \"Uh, sure.\" And then he was like, \"Can I take a look at your emails?\" I was like, \"Uh, sure.\" And then he was like, \"Can I take a look at your passwords?\" I was like, \"Uh, sure.\" And then he was like, \"Can I take a look at your social",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 18,
+        "word_count": 187,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 27709.4,
+      "total_ms": 27709.4,
+      "error": null
+    },
+    {
+      "id": "u03",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us about people using AI to write all their work emails.",
+      "answer": "I just read that some people are using AI to write all their work emails. I'm like, \"Wow, that's a lot of emails.\" I mean, I write a lot of emails, but I don't want to write all of them. I want to write some of them. I want to write some of them with my own two hands. I want to write some of them with my own two hands and my own two brains. I want to write some of them with my own two brains. I want to write some of them with my own two brains and my own two hands. I want to write some of them with my own two hands and my own two brains. I want to write some of them with my own two hands and my own two brains. I want to write some of them with my own two hands and my own two brains. I want to write some of them with my own two hands and my own two brains. I want to write some of them with my own two hands and my own two brains. I want to write some of them with my own two hands and my own two brains. I want to write some of them with my own two hands and my own two brains. I want to",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 16,
+        "word_count": 227,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 27790.88,
+      "total_ms": 27790.88,
+      "error": null
+    },
+    {
+      "id": "u04",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, how about a joke about Monday mornings and snoozing the alarm?",
+      "answer": "Well, I've got a joke for you. It's about Monday mornings and snoozing the alarm. So, here it is. I woke up this morning, and I was like, \"Oh, no, it's Monday. I'm gonna snooze the alarm. I'm gonna snooze the alarm. I'm gonna snooze the alarm.\" And then I woke up, and it was like, \"Oh, no, it's Monday. I'm not gonna snooze the alarm. I'm not gonna snooze the alarm. I'm not gonna snooze the alarm.\" -I'm not gonna snooze the alarm.",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 12,
+        "word_count": 84,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 14334.27,
+      "total_ms": 14334.27,
+      "error": null
+    },
+    {
+      "id": "u05",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us why smartwatches are constantly bossing us around to stand up.",
+      "answer": "I'm gonna stand up. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh. -Aww. -Ooh.",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 62,
+        "word_count": 65,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 27721.61,
+      "total_ms": 27721.61,
+      "error": null
+    },
+    {
+      "id": "u06",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, how about a joke about New Year's gym memberships?",
+      "answer": "Well, I just got my gym membership, and I'm like, \"I'm going to get in shape, I'm going to get in shape, I'm going to get in shape.\" And then I saw the guy who works at the gym, and I was like, \"Hey, how are you doing?\" And he was like, \"I'm doing great, I'm doing great, I'm doing great.\" -Ooh. -Aww.",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 5,
+        "word_count": 63,
+        "in_target_length": true
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 10442.1,
+      "total_ms": 10442.1,
+      "error": null
+    },
+    {
+      "id": "u07",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us about the chaos of trying to assemble flat-pack furniture without instructions.",
+      "answer": "I remember the first time I tried to assemble a flat-pack dresser. I thought, \"This is going to be easy. I'll just follow the instructions.\" But then I realized, \"Wait, there are no instructions.\" So I started Googling, \"How do you put together a dresser with no instructions?\" And the first result was a video of a guy who had the same problem. He was so frustrated, he threw the dresser out the window. I was like, \"No, no, no, no, no. We can do this. We can do this.\" I spent the next hour trying to figure it out. I was like, \"This is a drawer. This is a drawer. This is a drawer. This is a drawer.\" And then I finally got it. I was like, \"Yes! I did it!\" But then I looked at the clock, and I was like, \"Oh, my God. I spent an hour trying to put together a dresser with no instructions.\"",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 21,
+        "word_count": 159,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 22723.47,
+      "total_ms": 22723.47,
+      "error": null
+    },
+    {
+      "id": "u08",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, why do self-checkout machines always yell at you about the bagging area?",
+      "answer": "I don't know, but I do know that the other day, I was at a self-checkout and I was like, \"Okay, I'm ready to bag my own groceries.\" And the machine was like, \"You're not bagging anything, you're just paying for it.\" I was like, \"I'm not bagging anything? I'm bagging everything!\" And then it was like, \"You're not bagging anything, you're just paying for it.\" I was like, \"I'm not bagging anything? I'm bagging everything!\" And then it was like, \"You're not bagging anything, you're just paying for it.\" I was like, \"I'm not bagging anything? I'm bagging everything!\" And then it was like, \"You're not bagging anything, you're just paying for it.\" I was like, \"I'm not bagging anything? I'm bagging everything!\" And then it was like, \"You're not bagging anything, you're just paying for it.\" I was like, \"I'm not bagging anything? I'm bagging everything!\" And then it was like, \"You're not bagging anything, you're just",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 17,
+        "word_count": 159,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 27629.87,
+      "total_ms": 27629.87,
+      "error": null
+    },
+    {
+      "id": "u09",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us about spending 40 minutes scrolling Netflix just to watch nothing.",
+      "answer": "I know, right? I was like, \"I'll just watch a show, just one show, and then I'll be done.\" But then I'm like, \"Oh, I'll just watch one more episode.\" And then I'm like, \"Oh, I'll just watch one more show.\" And then I'm like, \"Oh, I'll just watch one more season.\" And then I'm like, \"Oh, I'll just watch one more series.\" And then I'm like, \"Oh, I'll just watch one more movie.\" And then I'm like, \"Oh, I'll just watch one more episode.\" And then I'm like, \"Oh, I'll just watch one more show.\" And then I'm like, \"Oh, I'll just watch one more season.\" And then I'm like, \"Oh, I'll just watch one more series.\" And then I'm like, \"Oh, I'll just watch one more movie.\" And then I'm like, \"Oh, I'll just watch one more episode.\" And then I'm like, \"Oh, I'll just watch one more show.\" And then I'm like, \"Oh, I'll just watch one more season.\" And",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 16,
+        "word_count": 163,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 27836.04,
+      "total_ms": 27836.04,
+      "error": null
+    },
+    {
+      "id": "u10",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, how about a joke about group chats that have way too many people in them?",
+      "answer": "I got a text from my friend, and it was like, \"Hey, I'm going to the beach. Can you bring me a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a... a",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 113,
+        "word_count": 133,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 27731.51,
+      "total_ms": 27731.51,
+      "error": null
+    },
+    {
+      "id": "v01",
+      "category": "held_out",
+      "source_video_id": "-qBKLfM2uiA",
+      "query": "Jimmy, tell us about the hilarious reason why McDonald's is switching to an open kitchen layout.",
+      "answer": "Well, I just heard that McDonald's is switching to an open kitchen layout, and I have to say, I'm a little worried. I mean, I don't want to see the guy who makes my Egg McMuffin in the middle of a food fight. -Ooh. -Aww. But seriously, I think they're doing it for a few reasons. One, it's going to make it easier for them to keep an eye on the food and make sure it's being prepared properly. And two, it's going to make it easier for them to clean up after a big mess. -Ooh. -Aww. But the real reason is that they want to make the whole experience more fun and interactive. I mean, imagine walking into a McDonald's and seeing the cooks making your food right in front of you. -Ooh. -Aww. It's like a cooking show, but with less of a chance of getting food poisoning.",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 14,
+        "word_count": 151,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 21888.3,
+      "total_ms": 21888.3,
+      "error": null
+    },
+    {
+      "id": "v02",
+      "category": "held_out",
+      "source_video_id": "-qBKLfM2uiA",
+      "query": "Jimmy, how about a joke about the importance of being protected from yourself, especially when it comes to online accounts?",
+      "answer": "I'm gonna tell you a joke about online security. I just got a notification that my password was changed. I'm like, \"Oh, great. I'm glad you changed it. I was about to change it to 'I love you, mom.'\" -Ooh. -Aww. -Oh, my God. -I'm like, \"I'm glad you changed it. I was about to change it to 'I love you, mom'.\" -Ooh. -Aww. -Oh, my God. -I'm like, \"I'm glad you changed it. I was about to change it to 'I love you, mom'.\" -Ooh. -Aww. -Oh, my God. -I'm like, \"I'm glad you changed it. I was about to change it to 'I love you, mom'.\" -Ooh. -Aww. -Oh, my God. -I'm like, \"I'm glad you changed it. I was about to change it to 'I love you, mom'.\" -Ooh. -Aww. -Oh, my God. -I'm like, \"I'm glad you changed it. I was about",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 30,
+        "word_count": 146,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 27608.42,
+      "total_ms": 27608.42,
+      "error": null
+    },
+    {
+      "id": "v03",
+      "category": "held_out",
+      "source_video_id": "zOQLrSi1peE",
+      "query": "Hey Jimmy, can you tell us what Kellogg's admitted to doing with the leftover corn flakes from last year's Thanksgiving?",
+      "answer": "I'm not sure if Kellogg's is making a new cereal called \"Leftover Corn Flakes\" or if they're just trying to save money by not buying new corn for this year's Thanksgiving. But I do know that they're not the only ones who have to deal with leftover corn. I mean, I have a lot of leftover corn on my face right now. -Ooh. -Aww. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my gosh. -Oh, my g",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 29,
+        "word_count": 136,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 27524.34,
+      "total_ms": 27524.34,
+      "error": null
+    },
+    {
+      "id": "v04",
+      "category": "held_out",
+      "source_video_id": "zOQLrSi1peE",
+      "query": "Jimmy, tell us why the Christmas tree's operatic performance is a \"merry\" disaster.",
+      "answer": "Well, I just saw a Christmas tree perform an opera, and it was a disaster. I mean, it was a disaster in the best way possible. The tree was so bad, it was like a Christmas miracle. It was like, \"Oh, my God, this tree is so bad, it's like a Christmas miracle.\" The tree was so bad, it was like, \"Oh, my God, this tree is so bad, it's like a Christmas miracle.\" The tree was so bad, it was like, \"Oh, my God, this tree is so bad, it's like a Christmas miracle.\" The tree was so bad, it was like, \"Oh, my God, this tree is so bad, it's like a Christmas miracle.\"",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 8,
+        "word_count": 116,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 17099.53,
+      "total_ms": 17099.53,
+      "error": null
+    },
+    {
+      "id": "v05",
+      "category": "held_out",
+      "source_video_id": "dku-9J0KxTM",
+      "query": "Jimmy, why do some candy companies feel the need to roast each other with brutal honesty in their ads?",
+      "answer": "I don't know, but I do know that when a candy company decides to roast another candy company, it's like a food fight in the candy aisle. I mean, just look at this ad from a few years ago where a Snickers commercial said, \"We're not the candy bar that roasts other candy bars. We're the candy bar that roasts.\" -Ooh. -Aww. But it's not just Snickers. I mean, take a look at this one from a Kit Kat commercial. \"We're not the candy bar that roasts other candy bars. We're the candy bar that roasts.\" -Ooh. -Aww. It's like a game of one-upmanship, but with candy bars.",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 12,
+        "word_count": 108,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 16768.16,
+      "total_ms": 16768.16,
+      "error": null
+    }
+  ]
+}

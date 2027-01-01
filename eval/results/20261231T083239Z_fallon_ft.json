@@ -1,0 +1,377 @@
+{
+  "timestamp_utc": "2026-12-31T08:32:38.562509+00:00",
+  "git_commit": "ed7d688",
+  "config": {
+    "name": "fallon_ft",
+    "model": "fallon-qwen",
+    "rag_enabled": false,
+    "retrieval_limit": 0,
+    "temperature": 0.0,
+    "max_tokens": 250,
+    "base_url": "http://localhost:11434/v1",
+    "prompt_sha256": "a322f46dbdd4",
+    "dataset_path": "eval/eval_prompts.jsonl",
+    "num_prompts": 15
+  },
+  "summary": {
+    "all": {
+      "count": 15,
+      "errors": 0,
+      "first_person_rate": 1.0,
+      "stage_direction_rate": 0.0,
+      "speaker_dash_rate": 1.0,
+      "in_target_length_rate": 0.0,
+      "avg_sentences": 37.27,
+      "avg_words": 130.3,
+      "avg_retrieval_ms": 0.0,
+      "avg_generation_ms": 21419.3,
+      "avg_total_ms": 21420.4,
+      "leakage_hits": 0
+    },
+    "unseen": {
+      "count": 10,
+      "errors": 0,
+      "first_person_rate": 1.0,
+      "stage_direction_rate": 0.0,
+      "speaker_dash_rate": 1.0,
+      "in_target_length_rate": 0.0,
+      "avg_sentences": 38.6,
+      "avg_words": 130.8,
+      "avg_retrieval_ms": 0.0,
+      "avg_generation_ms": 17679.9,
+      "avg_total_ms": 17680.8,
+      "leakage_hits": 0
+    },
+    "held_out": {
+      "count": 5,
+      "errors": 0,
+      "first_person_rate": 1.0,
+      "stage_direction_rate": 0.0,
+      "speaker_dash_rate": 1.0,
+      "in_target_length_rate": 0.0,
+      "avg_sentences": 34.6,
+      "avg_words": 129.4,
+      "avg_retrieval_ms": 0.0,
+      "avg_generation_ms": 28898.3,
+      "avg_total_ms": 28899.5,
+      "leakage_hits": 0
+    }
+  },
+  "results": [
+    {
+      "id": "u01",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us why people still insist on drinking iced coffee in the middle of winter.",
+      "answer": "I don't know what's going on here. -Yeah. -It's like, \"Iced coffee.\" -Yeah. -What? -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh, my God. -Yeah. -Oh",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 55,
+        "word_count": 112,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 25814.54,
+      "total_ms": 25815.6,
+      "error": null
+    },
+    {
+      "id": "u02",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us about the hilarious struggle of going through airport security.",
+      "answer": "and I'm like, \"I don't know.\" -Oh, my God. -Yeah. -It's like, \"What is this?\" -Yeah. -And then you get to the end and it's like, \"Oh, my God. This is a real thing.\" -Yeah. -And then you're like, \"Oh, my God. I'm going to die.\" -Yeah. -I don't know what's worse: the TSA or the TSA pre-check. -I think they're both bad. -Yeah. -But I think the TSA pre-check is worse because it's like, \"Oh, my God. I'm not even getting searched.\" -Yeah. -It's like, \"Oh, my God. I'm going to die.\" -Yeah. -And then you get to the end and it's like, \"Oh, my God. This is a real thing.\" -Yeah. -And then you're like, \"Oh, my God. I'm going to die.\" -Yeah. -I don't know what's worse: the TSA or the TSA pre-check. -I think they're both bad. -Yeah. -But I think the TSA pre-check is worse",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 30,
+        "word_count": 150,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 15469.78,
+      "total_ms": 15471.46,
+      "error": null
+    },
+    {
+      "id": "u03",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us about people using AI to write all their work emails.",
+      "answer": "and I'm gonna be like, \"I don't know what you're talking about.\" -Oh, my God. -Yeah. -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh! -Ooh",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 59,
+        "word_count": 72,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 15472.4,
+      "total_ms": 15473.37,
+      "error": null
+    },
+    {
+      "id": "u04",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, how about a joke about Monday mornings and snoozing the alarm?",
+      "answer": "-Welcome, welcome, welcome to \"The Tonight Show.\" This is it. You're here. You made it. -Oh! -Yeah. Welcome to the show. -Thank you very much. -You're here for the best show on TV. -I'm so excited. -It's \"The Tonight Show\" with Jimmy Fallon. -Ooh! -Yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah. -Oh! -Yeah. Welcome to the show. -Thank you very much. -You're here for the best show on TV. -Ooh! -Yeah. Welcome to the show. -Thank you very much. -You're here for the best show on TV. -Ooh! -Yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah. -Oh! -Yeah. Welcome to the show. -Thank you very much. -You're here for the best show on TV. -Ooh! -Yeah. Welcome to the show. -Thank you very much. -You're here for the best show on TV. -Ooh! -Yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah. -Oh!",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 38,
+        "word_count": 143,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 15914.6,
+      "total_ms": 15915.43,
+      "error": null
+    },
+    {
+      "id": "u05",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us why smartwatches are constantly bossing us around to stand up.",
+      "answer": "-Welcome, everybody. Welcome, welcome, welcome to \"The Tonight Show.\" This is it. You're here. You made it. Thank you very much for watching. Well, guys, I'm excited about this because I just got a new smartwatch from Apple. -Oh! -It's amazing. It's like having a personal assistant who's always there to remind you to stand up and move around. -Ooh! -Yeah. It's really cool. And it's not just standing up, though. It reminds you to drink water, take a break, do some stretching. -Oh! -It's like having a personal trainer in your pocket. -Ooh! -And the best part is, it's always there to remind you that you're doing a great job. -Ooh! -Yeah. I'm really excited about this. It's going to be so helpful for me. I'm going to be able to stand up more and drink more water.",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 24,
+        "word_count": 139,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 13770.02,
+      "total_ms": 13770.83,
+      "error": null
+    },
+    {
+      "id": "u06",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, how about a joke about New Year's gym memberships?",
+      "answer": "I'm gonna be honest with you, I don't know what happened to my New Year's resolution. I think it got lost in the mail. -Ooh! -Yeah, I'm like, \"Where is my New Year's resolution?\" And then I saw this. -Oh! -It's like, \"I'm sorry.\" -Ooh! -Yeah, I'm like, \"I don't know where my New Year's resolution is.\" It's like, \"I don't know where my New Year's resolution is.\" -Ooh! -Yeah, it's like... -Ooh! -It's like... -Ooh! -Yeah, it's like... -Ooh! -Yeah, it's like... -Ooh! -Yeah, it's like... -Ooh! -Yeah, it's like... -Ooh! -Yeah, it's like... -Ooh! -Yeah, it's like... -Ooh! -Yeah, it's like... -Ooh! -Yeah, it's like... -Ooh! -Yeah, it's like... -Ooh! -Yeah, it's like... -Ooh! -Yeah, it's like",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 36,
+        "word_count": 119,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 16822.1,
+      "total_ms": 16822.76,
+      "error": null
+    },
+    {
+      "id": "u07",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us about the chaos of trying to assemble flat-pack furniture without instructions.",
+      "answer": "and I'm gonna try to put this together. -Oh, my God. -I don't know what's going on here. -It's not working. -I don't know how to do this. -I can't figure out how to put this together. -I don't know what the hell is going on here. -This is ridiculous. -I'm gonna try to put this together. -Oh, my God. -I don't know what's going on here. -It's not working. -I don't know how to do this. -I can't figure out how to put this together. -I don't know what the hell is going on here. -This is ridiculous. -I'm gonna try to put this together. -Oh, my God. -I don't know what's going on here. -It's not working. -I donassistant\nassistant\ndon't know how to do this. -I can't figure out how to put this together. -I don't know what the hell is going on here. -This is ridiculous. -I'm gonna try to put this together. -Oh, my God. -I don't know what's going on here",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 27,
+        "word_count": 167,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 16357.67,
+      "total_ms": 16358.34,
+      "error": null
+    },
+    {
+      "id": "u08",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, why do self-checkout machines always yell at you about the bagging area?",
+      "answer": "I don't know. I think it's just a way to make sure that you're paying attention. -Yeah. -It's like, \"Hey, Jimmy, did you put your bag in the bagging area?\" -Yeah. -And then it's like, \"Did you put your bag in the bagging area? Did you put your bag in the bagging area? Did you put your bag in the bagging area? Did you put your bag in the bagging area? Did you put your bag in the bagging area?\" -Yeah. -And then it's like, \"Did you put your bag in the bagging area? Did you put your bag in the bagging area? Did you put your bag in the bagging area? Did you put your bag in the bagging area? Did you put your bag in the bagging area?\" -Yeah. -And then it's like, \"Did you put your bag in the bagging area? Did you put your bag in the bagging area? Did you put your bag in the bagging area? Did you put your bag in the bagging area? Did you put your bag in the bagging area?\" -Yeah. -And then it",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 24,
+        "word_count": 184,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 16624.03,
+      "total_ms": 16625.29,
+      "error": null
+    },
+    {
+      "id": "u09",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us about spending 40 minutes scrolling Netflix just to watch nothing.",
+      "answer": "I'm gonna do a little bit of that. -Oh! -Yeah. I'm gonna do that. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh!",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 69,
+        "word_count": 79,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 18327.86,
+      "total_ms": 18328.75,
+      "error": null
+    },
+    {
+      "id": "u10",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, how about a joke about group chats that have way too many people in them?",
+      "answer": "I'm gonna be honest with you, I don't know what to do. -Oh, my God. -I don't know if I should just leave the group chat or not. -Yeah. -Or if I should just stay and pretend like I'm still there. -Yeah. -It's a tough situation. -Yeah. -But here's the thing. If you're in a group chat, and you're like, \"I don't know what to do,\" then you probably shouldn't be in that group chat. -Oh, my God. -You should just leave it. -Yeah. -And if you're like, \"I'm gonna stay here and pretend like I'm still there,\" then you probably shouldn't be in that group chat either. -Yeah. -So the answer is, don't be in a group chat with too many people. -Oh, my God. -That's it. That's the answer right there. -Yeah. -Just don't do it. -Yeah. -Don't do it. -Yeah.",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 24,
+        "word_count": 143,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 22225.71,
+      "total_ms": 22226.58,
+      "error": null
+    },
+    {
+      "id": "v01",
+      "category": "held_out",
+      "source_video_id": "-qBKLfM2uiA",
+      "query": "Jimmy, tell us about the hilarious reason why McDonald's is switching to an open kitchen layout.",
+      "answer": "and I'm gonna be like, \"I don't know what you're talking about.\" -Oh, my God. -Yeah. -That's right. -And then I'll be like, \"I don't know what you're talking about.\" -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah. -Ooh! -Yeah.",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 53,
+        "word_count": 78,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 28291.67,
+      "total_ms": 28292.36,
+      "error": null
+    },
+    {
+      "id": "v02",
+      "category": "held_out",
+      "source_video_id": "-qBKLfM2uiA",
+      "query": "Jimmy, how about a joke about the importance of being protected from yourself, especially when it comes to online accounts?",
+      "answer": "and I'm gonna be like, \"Oh, my God. I can't believe I just did that.\" -Yeah. -And then I'll be like, \"I don't even know why I did that.\" -Yeah. -And then I'll be like, \"I don't even know what I was thinking.\" -Yeah. -And then I'll be like, \"Oh, my God. I can't believe I just did that.\" -Yeah. -And then I'll be like, \"I don't even know why I did that.\" -Yeah. -And then I'll be like, \"I don't even know what I was thinking.\" -Yeah. -And then I'll be like, \"Oh, my God. I can't believe I just did that.\" -Yeah. -And then I'll be like, \"I don't even know why I did that.\" -Yeah. -And then I'll be like, \"I don't even know what I was thinking.\" -Yeah. -And then I'll be like, \"Oh, my God. I can't believe I just did that.\" -Yeah. -And then I'll be like, \"I don't even know why",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 25,
+        "word_count": 158,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 29413.41,
+      "total_ms": 29415.26,
+      "error": null
+    },
+    {
+      "id": "v03",
+      "category": "held_out",
+      "source_video_id": "zOQLrSi1peE",
+      "query": "Hey Jimmy, can you tell us what Kellogg's admitted to doing with the leftover corn flakes from last year's Thanksgiving?",
+      "answer": "-Oh, my God! -I don't know. I'm not sure. -It's a big deal. -Yeah, it is. -What did they do? -I don't know. -Did they eat them all? -No, I don't think so. -Did they feed them to the pigs? -I don't know. -Did they make a new cereal out of them? -I don't know. -Did they just throw them in the trash? -I don't know. -What did they do with the leftover corn flakes from last year's Thanksgiving? -I don't know. -Kellogg's, what did you do with the leftover corn flakes from last year's Thanksgiving? -I don't know. -Kellogg's, what did you do with the leftover corn flakes from last year's Thanksgiving? -I don't know. -Kellogg's, what did you do with the leftover corn flakes from last year's Thanksgiving? -I don't know. -Kellogg's, what did you do with the leftover corn flakes from last year's Thanksgiving? -I don't know. -Kellogg's, what did you do with the leftover corn flakes from last year's",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 26,
+        "word_count": 163,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 27484.34,
+      "total_ms": 27485.66,
+      "error": null
+    },
+    {
+      "id": "v04",
+      "category": "held_out",
+      "source_video_id": "zOQLrSi1peE",
+      "query": "Jimmy, tell us why the Christmas tree's operatic performance is a \"merry\" disaster.",
+      "answer": "and I'm gonna be your friend. -Oh! -I'm gonna be your friend. -Ooh! -I'm gonna be your friend. -Aww! -I'm gonna be your friend. -Ooh! -I'm gonna be your friend. -Aww! -I'm gonna be your friend. -Ooh! -I'm gonna be your friend. -Aww! -I'm gonna be your friend. -Ooh! -I'm gonna be your friend. -Aww! -I'm gonna be your friend. -Ooh! -I'm gonna be your friend. -Aww! -I'm gonna be your friend. -Ooh! -I'm gonna be your friend. -Aww! -I'm gonna be your friend. -Ooh! -I'm gonna be your friend. -Aww! -I'm gonna be your friend. -Ooh! -I'm gonna be your friend. -Aww! -I'm gonna be your friend. -Ooh! -I'm gonna be your friend. -Aww! -I'm gonna be your friend. -Ooh! -I'm gonna be your friend. -Aww",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 42,
+        "word_count": 127,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 27060.4,
+      "total_ms": 27062.25,
+      "error": null
+    },
+    {
+      "id": "v05",
+      "category": "held_out",
+      "source_video_id": "dku-9J0KxTM",
+      "query": "Jimmy, why do some candy companies feel the need to roast each other with brutal honesty in their ads?",
+      "answer": "I don't know. I mean, it's not like they're trying to sell you anything. -Yeah. -Right? -No. -It's just... It's just a way to get your attention. -Yeah. -And if you're gonna roast someone, why not roast the competition? -Yeah. -I don't know. I mean, it's -- it's kind of fun. I like that. I like that. -Yeah. -It's like, \"Oh, my God! They just roasted me!\" -Yeah. -It's -- It's pretty funny. -Yeah. -And it's not like they're gonna get in trouble for it or anything. -Right. -I mean, it's not like the FTC is gonna come after them or anything. -No. -They can say whatever they want. -Yeah. -So I think it's a good way to get your attention.",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": true,
+        "sentence_count": 27,
+        "word_count": 121,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 32241.54,
+      "total_ms": 32242.04,
+      "error": null
+    }
+  ]
+}

@@ -3,6 +3,43 @@ from src.collection.db import TranscriptRepository
 from .chunking import chunk_transcript
 import json, pika
 from .vector_db import ChunkEmbedder, QdrantClient,QdrantRepository
+from datetime import datetime, timezone
+from qdrant_client.http.exceptions import ResponseHandlingException, UnexpectedResponse
+from pymongo.errors import PyMongoError
+
+
+def process_message(body: bytes, repo, embedder, qdrant) -> str:
+    # 1. Parse JSON + check youtube_video_id
+    #    If bad JSON / missing key / doc is None -> return "dead_letter"
+    # 2. Chunk, stamp lineage, embed, upsert into qdrant
+    # 3. Return "ack"
+    # (If Qdrant/Mongo raises a transient error, let it propagate or return "retry")
+
+    try:
+        payload = json.loads(body)
+        video_id = payload["youtube_video_id"]
+        if not isinstance(video_id, str) or not video_id.strip():
+            return "dead_letter"
+    except (json.JSONDecodeError, UnicodeDecodeError, TypeError, KeyError):
+        return "dead_letter"
+    try:
+        doc = repo.get_video_by_id(video_id)
+        if doc is None:
+            return "dead_letter"
+        chunks = chunk_transcript(doc)
+        now = datetime.now(timezone.utc).isoformat()
+        for chunk in chunks:
+            chunk.embedding_model = embedder.model_name
+            chunk.indexed_at = now
+        if chunks:
+            vectors = embedder.embed_chunks(chunks)
+            qdrant.upsert_chunks(chunks, vectors)
+            print(f"Successful chunking for video {video_id}\nTotal chunks for the video is {len(chunks)}")
+    except (ResponseHandlingException, UnexpectedResponse, PyMongoError, OSError, TimeoutError):
+        return "retry"
+    return "ack"
+
+
 
 def run_workers():
     
@@ -34,23 +71,13 @@ def run_workers():
 
 
     def on_message(ch, method, properties, body):
-        try:
-            video_id = json.loads(body)["youtube_video_id"]
-            doc = repo.get_video_by_id(video_id)
-            if doc is None:
-                ch.basic_nack(delivery_tag = method.delivery_tag, requeue = False)
-                return
-
-            chunks = chunk_transcript(doc)
-            if chunks:
-                vectors = embedder.embed_chunks(chunks)
-                qdrant.upsert_chunks(chunks, vectors)
-            print(f"Successful chunking for video {video_id}\nTotal chunks for the video is {len(chunks)}")
-            ch.basic_ack(delivery_tag = method.delivery_tag)
-        
-        except (json.JSONDecodeError, KeyError) as e:
-            print(f"Invalid message payload: {e}")
-            ch.basic_nack(delivery_tag = method.delivery_tag, requeue = False)
+        outcome = process_message(body, repo, embedder, qdrant)
+        if outcome == "ack":
+            ch.basic_ack(delivery_tag=method.delivery_tag)
+        elif outcome == "retry":
+            ch.basic_nack(delivery_tag=method.delivery_tag, requeue=True)
+        else:
+            ch.basic_nack(delivery_tag=method.delivery_tag, requeue=False)
 
 
     channel.basic_consume(queue= settings.rabbitmq_queue, on_message_callback= on_message, auto_ack= False)

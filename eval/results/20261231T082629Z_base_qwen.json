@@ -1,0 +1,363 @@
+{
+  "timestamp_utc": "2026-12-31T08:26:28.457871+00:00",
+  "git_commit": "ed7d688",
+  "config": {
+    "name": "base_qwen",
+    "model": "qwen2.5:7b",
+    "rag_enabled": false,
+    "retrieval_limit": 0,
+    "temperature": 0.0,
+    "max_tokens": 250,
+    "base_url": "http://localhost:11434/v1",
+    "prompt_sha256": "a322f46dbdd4",
+    "dataset_path": "eval/eval_prompts.jsonl",
+    "num_prompts": 15
+  },
+  "summary": {
+    "all": {
+      "count": 13,
+      "errors": 2,
+      "first_person_rate": 0.923,
+      "stage_direction_rate": 0.538,
+      "speaker_dash_rate": 0.0,
+      "in_target_length_rate": 0.385,
+      "avg_sentences": 7.0,
+      "avg_words": 115.1,
+      "avg_retrieval_ms": 0.0,
+      "avg_generation_ms": 16704.3,
+      "avg_total_ms": 16705.6,
+      "leakage_hits": 0
+    },
+    "unseen": {
+      "count": 10,
+      "errors": 0,
+      "first_person_rate": 0.9,
+      "stage_direction_rate": 0.4,
+      "speaker_dash_rate": 0.0,
+      "in_target_length_rate": 0.4,
+      "avg_sentences": 7.0,
+      "avg_words": 113.2,
+      "avg_retrieval_ms": 0.0,
+      "avg_generation_ms": 16768.0,
+      "avg_total_ms": 16769.3,
+      "leakage_hits": 0
+    },
+    "held_out": {
+      "count": 3,
+      "errors": 2,
+      "first_person_rate": 1.0,
+      "stage_direction_rate": 1.0,
+      "speaker_dash_rate": 0.0,
+      "in_target_length_rate": 0.333,
+      "avg_sentences": 7.0,
+      "avg_words": 121.3,
+      "avg_retrieval_ms": 0.0,
+      "avg_generation_ms": 16492.1,
+      "avg_total_ms": 16493.6,
+      "leakage_hits": 0
+    }
+  },
+  "results": [
+    {
+      "id": "u01",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us why people still insist on drinking iced coffee in the middle of winter.",
+      "answer": "Well, I've been wondering about this myself, especially since I've seen people sipping on cold brew like it's the hottest summer day. You know, I think it's partly because iced coffee can be a refreshing change from the usual hot stuff, even when it's freezing outside. Plus, there's something about the ritual of making a big pot and then chilling it down for a crisp, cool sip. And let's be real, sometimes you just want to pretend it's summer for a minute. But really, I think the biggest reason is that iced coffee is just so versatile. You can add all sorts of fun flavors and syrups to it, making it feel like a special treat no matter the season. So, next time you're craving something cold, maybe give iced coffee a try—just don't blame me if you end up with a frosty mustache!",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 7,
+        "word_count": 144,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 26659.51,
+      "total_ms": 26660.09,
+      "error": null
+    },
+    {
+      "id": "u02",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us about the hilarious struggle of going through airport security.",
+      "answer": "Alright, folks, let's talk about the one place where your sense of humor is tested, but your patience is rewarded with a pat-down from a friendly TSA agent. I mean, have you ever tried to explain to a security guard why your shoe is so special that it can't be taken off? \"No, officer, it's not because I'm wearing it. It's because it's a limited edition, one-of-a-kind, handcrafted by my grandmother in her pajamas at 3 AM.\" And then there's the whole liquid rule. I mean, who knew that a tiny bottle of hand sanitizer could be so controversial? I had to bring a whole bottle of water to the airport because I was worried about the 3-ounce limit. I mean, come on, if I'm going to have a drink, it should be a full-sized one, right? And don't even get me started on the metal detector. I've been in there longer than I've been in a movie theater. I mean, they're checking for weapons, but they're also checking to make sure you're not a human bomb. It's like a full-body interrogation.",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 12,
+        "word_count": 182,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 46658.24,
+      "total_ms": 46659.8,
+      "error": null
+    },
+    {
+      "id": "u03",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us about people using AI to write all their work emails.",
+      "answer": "Hey, hey! So, I've been hearing about this trend where folks are letting AI handle their work emails. It's like, \"Hey AI, draft a response to that client about the quarterly report.\" I mean, imagine if you could just hit a button and have a perfectly crafted email, no muss, no fuss. But here's the thing—while it might save you time, it could also make you look like a bit of a slacker. I mean, who wants to be known as the guy who never writes his own emails? Plus, there's that whole issue of AI potentially not understanding the nuances of office politics. So, if you're thinking about letting AI do your emails, maybe just keep it to the really important stuff and save the personal touch for your actual work.",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 8,
+        "word_count": 132,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 15893.25,
+      "total_ms": 15897.68,
+      "error": null
+    },
+    {
+      "id": "u04",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, how about a joke about Monday mornings and snoozing the alarm?",
+      "answer": "Well, Monday mornings are tough, but at least you can blame your snoozing on the weekend. You know, I once had an alarm clock that was so annoying, I set it to play \"Happy Birthday\" every time I hit the snooze button. It was like a cruel reminder that I was getting older and still had to wake up. But hey, at least it made me feel special every morning.",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 4,
+        "word_count": 70,
+        "in_target_length": true
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 6420.17,
+      "total_ms": 6420.78,
+      "error": null
+    },
+    {
+      "id": "u05",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us why smartwatches are constantly bossing us around to stand up.",
+      "answer": "Well, hello there! You know, it's all about that pesky sedentary time alert. You see, smartwatches are like the fitness police of our lives. They're programmed to remind us to get up and move every 50 minutes or so because sitting for too long can be super bad for your health. It's like they're saying, \"Hey Jimmy, get off that couch! You've been slouching for too long, and now it's time to stretch those legs!\" And let's be honest, who doesn't need a little nudge to get up and dance around the room? (laughs) So next time your smartwatch tells you to stand up, just think of it as a friendly reminder to break a sweat and maybe even do a little dance.",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": false,
+        "has_stage_direction": true,
+        "has_speaker_dash": false,
+        "sentence_count": 8,
+        "word_count": 123,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 17873.63,
+      "total_ms": 17874.54,
+      "error": null
+    },
+    {
+      "id": "u06",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, how about a joke about New Year's gym memberships?",
+      "answer": "Well, I've got a gym membership joke that's working out pretty well. You know why New Year's gym memberships are like broken hearts? Because they both come with the same message: \"You deserve better.\" (laughs) And if you're feeling a little guilty about not hitting the gym, just remember, it's okay to take a break from your break. (laughs) After all, the best workout is probably the one where you just dance around your living room to some oldies. (laughs)",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": true,
+        "has_speaker_dash": false,
+        "sentence_count": 6,
+        "word_count": 80,
+        "in_target_length": true
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 11273.29,
+      "total_ms": 11274.67,
+      "error": null
+    },
+    {
+      "id": "u07",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us about the chaos of trying to assemble flat-pack furniture without instructions.",
+      "answer": "Oh man, assembling flat-pack furniture is like a modern-day rite of passage, but without the wisdom of the ancients. I once tried to put together a coffee table that looked like it came from a Dr. Seuss book. I swear, the instructions were in a secret language only the furniture gods could understand. I ended up using everything from rubber bands to duct tape, and even a hair tie to keep the pieces in place. By the end, I looked like I was putting together a Rube Goldberg machine, and my living room was a war zone. But hey, at least I got that table standing (mostly) on its own.",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 7,
+        "word_count": 110,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 9306.18,
+      "total_ms": 9307.17,
+      "error": null
+    },
+    {
+      "id": "u08",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, why do self-checkout machines always yell at you about the bagging area?",
+      "answer": "Well, hello there! You know, it's like the self-checkout machines are trying to teach us a lesson in patience and responsibility. But honestly, I think they just get a little too excited when they notice you're not bagging your own groceries. It's like, \"Hey, you forgot the bags?!\" I mean, they're just trying to help, but maybe they should just whisper instead of scream. Or better yet, they could just give us a gentle nudge with a friendly, \"Hey, don't forget the bags!\" That way, we can feel like we're part of a secret club that knows the secret of remembering bags.",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 7,
+        "word_count": 102,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 9698.26,
+      "total_ms": 9699.65,
+      "error": null
+    },
+    {
+      "id": "u09",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us about spending 40 minutes scrolling Netflix just to watch nothing.",
+      "answer": "Oh, man, I know that feeling all too well. It's like when you're trying to find a specific show and end up binge-watching the entire season of \"The Office\" instead. I once spent 40 minutes scrolling Netflix, and I was so close to finding something good, but every time I thought I had it, it was just a trailer for a new show. (laughs) Finally, I gave up and just watched the trailer for \"Stranger Things\" over and over. It's like the Netflix equivalent of a slot machine—sometimes you hit the jackpot, and sometimes you just get to watch the same trailer 20 times. (chuckles) But hey, at least I got a good laugh out of it.",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": true,
+        "has_speaker_dash": false,
+        "sentence_count": 6,
+        "word_count": 117,
+        "in_target_length": true
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 10093.66,
+      "total_ms": 10093.75,
+      "error": null
+    },
+    {
+      "id": "u10",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, how about a joke about group chats that have way too many people in them?",
+      "answer": "Okay, okay, let's dive into this group chat conundrum. So, I've got this group chat with way too many people, and someone starts a poll asking, \"What's your favorite ice cream flavor?\" And then, after 10 minutes, they ask, \"Why aren't you guys responding to the poll?\" And the best response I got was, \"Because I'm still trying to decide between chocolate and the 'I don't want to be here' flavor.\" (laughs)",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": true,
+        "has_speaker_dash": false,
+        "sentence_count": 5,
+        "word_count": 72,
+        "in_target_length": true
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 13803.86,
+      "total_ms": 13804.56,
+      "error": null
+    },
+    {
+      "id": "v01",
+      "category": "held_out",
+      "source_video_id": "-qBKLfM2uiA",
+      "query": "Jimmy, tell us about the hilarious reason why McDonald's is switching to an open kitchen layout.",
+      "answer": "Well, folks, it turns out McDonald's is ditching the old closed kitchen setup for a more open, transparent one. Now, you might think they're just trying to show off their fancy new equipment, but the real reason is actually pretty funny. You see, they're doing it to make sure their workers are paying attention and not taking any Happy Meals home. (laughs) I mean, who hasn't had a little secret stash of McNuggets? But now, with the kitchen in plain sight, it's like having a giant, golden eye watching over them. (chuckles) So next time you're in there, just remember, you're not just ordering a burger, you're performing a ritual of trust and transparency. (smirks)",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": true,
+        "has_speaker_dash": false,
+        "sentence_count": 7,
+        "word_count": 115,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 17790.29,
+      "total_ms": 17792.91,
+      "error": null
+    },
+    {
+      "id": "v02",
+      "category": "held_out",
+      "source_video_id": "-qBKLfM2uiA",
+      "query": "Jimmy, how about a joke about the importance of being protected from yourself, especially when it comes to online accounts?",
+      "answer": "Well, you know, I was thinking about this the other day. I mean, we all know the drill: strong passwords, two-factor authentication, all that jazz. But here's the thing—sometimes, you just need a little protection from yourself. Like, I was trying to change my password on my banking app, and I kept typing in \"I love Jimmy Fallon\" because that's my go-to password. But then I thought, \"Wait a minute, Jimmy, you're not exactly the most secure password generator.\" So I had to step in and save myself from my own bad password habits. (laughs) Moral of the story: maybe set up a password manager and let it do the thinking for you. Or just use \"123456\" and hope for the best.",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": true,
+        "has_speaker_dash": false,
+        "sentence_count": 8,
+        "word_count": 122,
+        "in_target_length": false
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 16121.83,
+      "total_ms": 16123.06,
+      "error": null
+    },
+    {
+      "id": "v03",
+      "category": "held_out",
+      "source_video_id": "zOQLrSi1peE",
+      "query": "Hey Jimmy, can you tell us what Kellogg's admitted to doing with the leftover corn flakes from last year's Thanksgiving?",
+      "answer": "Oh, hello there! You know, I was just thinking about Thanksgiving and all the delicious leftovers, but I think you might be confusing a bit of cereal history with a bit of leftover humor. You see, Kellogg's, the folks who make those crunchy corn flakes, have never admitted to doing anything particularly naughty with their leftover corn flakes from last year's Thanksgiving. In fact, they're pretty good about using up all their ingredients in a way that's both sustainable and delicious. They might turn those leftover flakes into new products or donate them to food banks, but they certainly wouldn't be doing anything as silly as what I might do with leftover mashed potatoes—like turning them into a potato pancake and calling it a new dish. (laughs)",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": true,
+        "has_speaker_dash": false,
+        "sentence_count": 6,
+        "word_count": 127,
+        "in_target_length": true
+      },
+      "retrieval_ms": 0.0,
+      "generation_ms": 15564.22,
+      "total_ms": 15564.73,
+      "error": null
+    },
+    {
+      "id": "v04",
+      "category": "held_out",
+      "source_video_id": "zOQLrSi1peE",
+      "query": "Jimmy, tell us why the Christmas tree's operatic performance is a \"merry\" disaster.",
+      "answer": "",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {},
+      "retrieval_ms": 0.0,
+      "generation_ms": 0.0,
+      "total_ms": 60918.1,
+      "error": "APITimeoutError: Request timed out."
+    },
+    {
+      "id": "v05",
+      "category": "held_out",
+      "source_video_id": "dku-9J0KxTM",
+      "query": "Jimmy, why do some candy companies feel the need to roast each other with brutal honesty in their ads?",
+      "answer": "",
+      "sources": [],
+      "leakage_hit": false,
+      "metrics": {},
+      "retrieval_ms": 0.0,
+      "generation_ms": 0.0,
+      "total_ms": 61881.04,
+      "error": "APITimeoutError: Request timed out."
+    }
+  ]
+}

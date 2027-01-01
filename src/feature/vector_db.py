@@ -10,9 +10,11 @@ class QdrantSettings(BaseSettings):
     qdrant_host: str = "localhost"
     qdrant_port: int = 6333
     qdrant_collection: str = "fallon_monologues"
+    qdrant_timeout_seconds: float = 5
 
 class ChunkEmbedder:
     def __init__(self, model_name: str = "all-MiniLM-L6-v2"):
+        self.model_name = model_name
         self.model = SentenceTransformer(model_name)
     def embed_chunks(self, chunks: list[TranscriptChunk]):
         encoded = self.model.encode([c.text for c in chunks])
@@ -26,7 +28,9 @@ class QdrantRepository:
         self.settings = settings or QdrantSettings()
         self.client = QdrantClient(
             host= self.settings.qdrant_host,
-            port= self.settings.qdrant_port
+            port= self.settings.qdrant_port,
+            timeout= self.settings.qdrant_timeout_seconds
+                    
         )
         if not self.client.collection_exists(self.settings.qdrant_collection):
             self.client.create_collection(

@@ -11,4 +11,7 @@ class TranscriptChunk(BaseModel):
     text: str 
     start_time: float
     end_time: float
+    cleaning_version: str = "v2"
+    embedding_model: str | None = None
+    indexed_at: str | None = None
 

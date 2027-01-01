@@ -9,4 +9,6 @@ uv.lock
 models/
 *.pem
 *.zip
+*.gguf
+.pytest_cache/
 Modelfile

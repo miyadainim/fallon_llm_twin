@@ -1,18 +1,26 @@
 from src.feature.vector_db import ChunkEmbedder, QdrantRepository
 import argparse
+from .schemas import RetrievedChunk
+from qdrant_client.http.exceptions import ResponseHandlingException, UnexpectedResponse
+from .exceptions import RetrieverError
 
 
 # Access the Qdrant database and retrieves the most relevant transcript chunks using a query
 
 class MonologueRetriever:
-    def __init__(self):
-        self.embedder = ChunkEmbedder()
+    def __init__(self, embedder = None, vector_db = None):
+        self.embedder = embedder or ChunkEmbedder()
+        self.qdrant = vector_db or QdrantRepository()
     
     def query_retriever(self, query, limit = 5):
-        qdrant = QdrantRepository()
         query_vector = self.embedder.embed_query(query)
         try: 
-            responses = qdrant.search(query_vector=query_vector, limit=limit)
+            responses = self.qdrant.search(query_vector=query_vector, limit=limit)
+
+        except (UnexpectedResponse, ResponseHandlingException, OSError, TimeoutError) as exc:
+            raise RetrieverError("Vector store search failed") from exc
+        try:
+            output = []
             for response in responses:
                 print(
                 f"""Score: {response.score}
@@ -21,9 +29,18 @@ class MonologueRetriever:
                     Text: {response.payload["text"]}
                     """
                 )
-            return responses
-        finally:
-            qdrant.close()
+                output.append(RetrievedChunk(
+                    text = response.payload['text'],
+                    title = response.payload['title'],
+                    video_url = response.payload['video_url'],
+                    start_time= response.payload['start_time'],
+                    score = response.score
+                ))
+            return output
+        except (KeyError, TypeError, ValueError) as exc:
+            raise RetrieverError("Retrieved chunk payload is malformed") from exc
+    def close(self):
+        self.qdrant.close()
 
 
 if __name__ == "__main__":

@@ -1,12 +1,13 @@
 from src.collection.schemas import RawTranscriptDocument
-from .cleaning import clean_snippets
+from .cleaning import clean_snippets, CLEANING_VERSION
 from .schemas import TranscriptChunk
 
 def chunk_transcript(doc:RawTranscriptDocument, max_chars: int = 800, overlap_snippets: int = 2):
     if not doc.raw_snippets:
         return []
-    doc.raw_snippets = clean_snippets(doc.raw_snippets)
-    if not doc.raw_snippets:
+    cleaned = clean_snippets(doc.raw_snippets)
+    
+    if not cleaned:
         return []
     
     
@@ -14,7 +15,7 @@ def chunk_transcript(doc:RawTranscriptDocument, max_chars: int = 800, overlap_sn
     total_char=0
     chunk_index = 0
     final_chunks = []
-    for text in doc.raw_snippets:
+    for text in cleaned:
         if queue and (total_char + len(text.text) > max_chars):
 
             chunk = TranscriptChunk(
@@ -24,7 +25,8 @@ def chunk_transcript(doc:RawTranscriptDocument, max_chars: int = 800, overlap_sn
                 chunk_index = chunk_index,
                 text = " ".join([i.text for i in queue]),
                 start_time = queue[0].start,
-                end_time = queue[-1].start + queue[-1].duration
+                end_time = queue[-1].start + queue[-1].duration,
+                cleaning_version = CLEANING_VERSION
             )
             queue = queue[-overlap_snippets:] if overlap_snippets > 0 else []
             chunk_index += 1
