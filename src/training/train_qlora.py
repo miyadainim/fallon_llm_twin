@@ -9,9 +9,9 @@ from trl import SFTConfig, SFTTrainer
 
 class TrainingConfig(BaseSettings):
     base_model: str = "Qwen/Qwen2.5-7B-Instruct"
-    train_file: str = "data/sft_train.jsonl"
-    val_file: str = "data/sft_val.jsonl"
-    output_dir: str = "models/fallon-qlora"
+    train_file: str = "data/sft_train_v2.jsonl"
+    val_file: str = "data/sft_val_v2.jsonl"
+    output_dir: str = "models/fallon-qlora-v2"
     num_train_epochs: int = 3
     learning_rate: float = 2e-4
     per_device_train_batch_size: int = 2
@@ -43,6 +43,15 @@ if __name__ == "__main__":
         "json",
         data_files = {"train":config.train_file, 
                      "validation":config.val_file})
+    #Convert messages -> prompt/completion
+    def to_prompt_completion(example):
+        msgs = example["messages"]
+        return {
+            "prompt": msgs[:-1],       # system + user (masked to -100)
+            "completion": msgs[-1:],   # assistant monologue ONLY (trained!)
+        }
+
+    dataset = dataset.map(to_prompt_completion, remove_columns=dataset["train"].column_names)
 
     #Extracting Model from HuggingFace
     model = AutoModelForCausalLM.from_pretrained(
@@ -70,7 +79,8 @@ if __name__ == "__main__":
         eval_strategy="epoch",
         save_strategy="epoch",
         logging_steps=10,
-        max_length=1024
+        max_length=1024,
+        completion_only_loss=True,
 
     )
 

@@ -67,8 +67,8 @@ def build_sft_dataset(output_dir : Path = Path("data"), val_ratio: float = 0.1) 
                 val_list.extend(extract_chunks(index))
         
         output_dir.mkdir(parents=True, exist_ok=True)
-        save_jsonl(train_list, output_dir/"sft_train.jsonl")
-        save_jsonl(val_list, output_dir/"sft_val.jsonl")
+        save_jsonl(train_list, output_dir/"sft_train_v2.jsonl")
+        save_jsonl(val_list, output_dir/"sft_val_v2.jsonl")
         print("Successfully saved into the data folder")
     finally:
         repo.close()

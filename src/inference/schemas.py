@@ -1,5 +1,5 @@
 from pydantic import BaseModel, Field, StringConstraints
-from typing import Annotated
+from typing import Annotated, Literal
 
 
 class SourceClip(BaseModel):
@@ -23,6 +23,14 @@ class GenerateResponse(BaseModel):
     latency_ms : float
     retrieval_ms : float = 0.0
     generation_ms : float = 0.0
+
+
+class FeedbackRequest(BaseModel):
+    query: str = Field(..., min_length=1, max_length=500)
+    answer: str = Field(..., min_length=1)
+    model: str = Field(..., min_length=1)
+    rating: Literal["up", "down"]
+    latency_ms: float = 0.0
 
 class RetrievedChunk(BaseModel):
     text: str

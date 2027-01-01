@@ -1,0 +1,293 @@
+{
+  "timestamp_utc": "2027-01-01T12:57:54.385750+00:00",
+  "git_commit": "colab",
+  "config": {
+    "name": "fallon_ft_v2_scale04",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "adapter": "fallon-qlora-v2",
+    "cleaning_version": "v2",
+    "completion_only_loss": true,
+    "lora_scale": 0.4,
+    "temperature": 0.0,
+    "max_tokens": 250,
+    "prompt_sha256": "a322f46dbdd4",
+    "num_prompts": 15
+  },
+  "summary": {
+    "all": {
+      "count": 15,
+      "errors": 0,
+      "first_person_rate": 0.933,
+      "stage_direction_rate": 0.0,
+      "speaker_dash_rate": 0.0,
+      "in_target_length_rate": 0.333,
+      "avg_sentences": 7.6,
+      "avg_words": 119.3,
+      "avg_generation_ms": 16250.3
+    },
+    "unseen": {
+      "count": 10,
+      "errors": 0,
+      "first_person_rate": 0.9,
+      "stage_direction_rate": 0.0,
+      "speaker_dash_rate": 0.0,
+      "in_target_length_rate": 0.2,
+      "avg_sentences": 8.2,
+      "avg_words": 122.9,
+      "avg_generation_ms": 16761.4
+    },
+    "held_out": {
+      "count": 5,
+      "errors": 0,
+      "first_person_rate": 1.0,
+      "stage_direction_rate": 0.0,
+      "speaker_dash_rate": 0.0,
+      "in_target_length_rate": 0.6,
+      "avg_sentences": 6.4,
+      "avg_words": 112.2,
+      "avg_generation_ms": 15228.0
+    }
+  },
+  "results": [
+    {
+      "id": "u01",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us why people still insist on drinking iced coffee in the middle of winter.",
+      "answer": "Well, it could be because Iced Coffee is like a warm hug in a cup. It's like when you're walking outside in the cold and suddenly someone hands you a big glass of something sweet and refreshing. Plus, there’s this idea that the caffeine will help keep your body warmer, which might not be true but feels good anyway. Maybe they’re just trying to add some variety to their routine; who says we have to stick to hot drinks all year round? And let’s face it, sometimes you want something different than what everyone else has, especially during those long, dark winters where you need every little bit of cheer you can get.",
+      "metrics": {
+        "has_first_person": false,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 5,
+        "word_count": 113,
+        "in_target_length": true
+      },
+      "generation_ms": 14443.36
+    },
+    {
+      "id": "u02",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us about the hilarious struggle of going through airport security.",
+      "answer": "Oh man, nothing says vacation quite like the long lines at TSA checkpoints! I mean, you get to the front of the line and they scan your carry-on... then realize it’s a giant bottle of wine you’re trying to sneak by. And don’t forget the moment when you pull out your boarding pass and they look at it like “Is this thing on? It looks like a receipt!” Then there’s that awkward conversation where you have to explain why you’ve got an extra pair of shoes packed in your bag because apparently, everyone is always forgetting one pair. But hey, once we make it past security, we can finally enjoy our flight without worrying about being questioned every five minutes. It’s all worth it for those post-flight high fives from our fellow travelers who made it through just fine too.",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 8,
+        "word_count": 140,
+        "in_target_length": false
+      },
+      "generation_ms": 18221.14
+    },
+    {
+      "id": "u03",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us about people using AI to write all their work emails.",
+      "answer": "Hey! So I was just reading that some folks out there have been trying to get AI to write their work emails for them. And you know what? It’s pretty funny when it goes wrong because sometimes these AIs think they’re writing to your boss but actually send it to your mom. Or maybe they just decide to be super formal and start every email with “Dear esteemed colleague.” But hey, at least we can laugh about it. If nothing else, it proves that even AI needs someone to proofread its messages.",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 7,
+        "word_count": 92,
+        "in_target_length": false
+      },
+      "generation_ms": 12021.28
+    },
+    {
+      "id": "u04",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, how about a joke about Monday mornings and snoozing the alarm?",
+      "answer": "Well, I have just the thing! So you're lying there on your bed, feeling so groggy that all you can think is, why did I set my alarm at six when it’s still dark outside? Then you remember... I didn't set an alarm because I’m a grown-up now. No more waking up early; I'm finally snoozing till noon. But then reality sets in, and you realize, maybe this isn’t such a great idea after all. Because let me tell you, by noon, everyone else has already had their coffee, taken their vitamins, and done three rounds of yoga. And I wake up thinking, “Why am I not meditating?” but I’ve missed the boat. By noon, I've probably already eaten lunch and watched two episodes of Friends. And then I wonder, where did the morning go? Oh well, back to the drawing board tomorrow. Snooze button, here we come.",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 13,
+        "word_count": 148,
+        "in_target_length": false
+      },
+      "generation_ms": 21437.12
+    },
+    {
+      "id": "u05",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us why smartwatches are constantly bossing us around to stand up.",
+      "answer": "Hey! So I have this cool new smartwatch that keeps reminding me every hour to get off my butt and walk around. It’s like it has some kind of internal mission control telling it, “Stand up! Move your legs!” But really, they’re just trying to help prevent those pesky desk jobs from turning into something more permanent—like a couch job. They want you to take breaks so you don’t end up looking like one of those chairs at an office party nobody wants to sit on. And hey, who knew standing was such a big deal? Now we all need a little reminder to stay active—even when our bodies feel like they’ve already sat through a marathon.",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 8,
+        "word_count": 117,
+        "in_target_length": false
+      },
+      "generation_ms": 15541.44
+    },
+    {
+      "id": "u06",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, how about a joke about New Year's gym memberships?",
+      "answer": "So I'm at the gym today and this guy is working out on the elliptical and he looks over and says, \"How you doing?\" And I say, \"Good, just trying not to be the one holding up traffic.\" Then my trainer comes by and she sees me looking at him and she goes, \"Hey, are you guys getting along?\" I said, \"Yeah, we're great! He just asked me what kind of car I drive... and I told him it was an exercise machine!\"",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 7,
+        "word_count": 83,
+        "in_target_length": false
+      },
+      "generation_ms": 11699.99
+    },
+    {
+      "id": "u07",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us about the chaos of trying to assemble flat-pack furniture without instructions.",
+      "answer": "Oh man, I love that feeling when you think you're going to build something cool from IKEA but it goes sideways right away. Like last time I tried to put together a bookcase... It was supposed to be simple, just two shelves and some legs. But then I realized there were three different types of screws! And the instructions? They looked more complicated than my tax returns. So I started assembling, thinking, \"This is easy.\" Then I got to step four, which said to attach shelf A to leg B using screw C, but wait—where did screw D come from? I thought we already used all the screws. I ended up calling my dad, who's an engineer, because he had seen this exact model before. He told me, \"Just start over. You can't go back once you've made one mistake.\" And so began another half-hour of frustration until finally, miraculously, it went together. The best part? When someone asks how long it took, I just say, \"About five hours,\" and they never know what hit 'em.",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 15,
+        "word_count": 176,
+        "in_target_length": false
+      },
+      "generation_ms": 24435.33
+    },
+    {
+      "id": "u08",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, why do self-checkout machines always yell at you about the bagging area?",
+      "answer": "Well, it’s like they’re trying to get me on my last nerve before I leave the store! You know that one time, I was super excited because I had a coupon for free bags, but when I got to the machine, it said “Bagging required” right above where I needed to put in my items. It felt like it was mocking me, like, \"Hey, you thought this would be easy, didn’t you?\" Then there was another time when I tried to sneak a small item into my pocket instead of putting it back in the cart, and it went off like an alarm siren—like, \"THAT'S IT, YOU'RE DONE!\" I swear those machines have feelings too; sometimes I think they just want to see how long I can hold out against their demands.",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 5,
+        "word_count": 132,
+        "in_target_length": true
+      },
+      "generation_ms": 18469.48
+    },
+    {
+      "id": "u09",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us about spending 40 minutes scrolling Netflix just to watch nothing.",
+      "answer": "Oh man, I know that feeling! You're sitting there thinking, \"Just one more show before bed,\" but then you hit pause on episode three of that new series and realize...you've watched zero episodes. It’s like when you start a puzzle expecting it’ll take an hour, end up finishing it, and then find out your entire family already did it last year. Or when you go to the gym for a quick workout, come home, and realize you’ve been doing planks since morning. But hey, at least you’re not the guy who thought he was going to read one chapter of a book and ended up reading all five. So remember, sometimes the best thing is to just pick something random from the list and see where it takes you.",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 7,
+        "word_count": 129,
+        "in_target_length": false
+      },
+      "generation_ms": 17338.08
+    },
+    {
+      "id": "u10",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, how about a joke about group chats that have way too many people in them?",
+      "answer": "Okay! So I got this group chat where everyone is just arguing over who should order the pizza—like, it’s been going on for weeks now. One guy says he’ll get it but then someone else texts back, “No, you already did last week!” Then there’s another one who pipes up, “Wait, wait, we agreed on pepperoni! No, not sausage!” It’s chaos. And let me tell you, when they finally do agree, by the time the pizza arrives, half of them aren’t even hungry anymore because they were so busy trying to figure out what kind of cheese to get.",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 7,
+        "word_count": 99,
+        "in_target_length": false
+      },
+      "generation_ms": 14007.19
+    },
+    {
+      "id": "v01",
+      "category": "held_out",
+      "source_video_id": "-qBKLfM2uiA",
+      "query": "Jimmy, tell us about the hilarious reason why McDonald's is switching to an open kitchen layout.",
+      "answer": "Oh my gosh, you guys! So, it turns out that McDonald’s has been doing something pretty crazy behind closed doors—literally! They’ve decided to switch to this new open kitchen concept where all your food gets made right before your eyes. And here’s the funny part—they were actually trying to hide some of their workers from customers because they thought people wouldn’t tip as much if they could see how long the line was getting. But now everyone can watch the magic happen, and it just might make tipping easier since we’re all excited by the spectacle. It’s like going from watching TV to live theater at dinnertime!",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 6,
+        "word_count": 107,
+        "in_target_length": true
+      },
+      "generation_ms": 14289.15
+    },
+    {
+      "id": "v02",
+      "category": "held_out",
+      "source_video_id": "-qBKLfM2uiA",
+      "query": "Jimmy, how about a joke about the importance of being protected from yourself, especially when it comes to online accounts?",
+      "answer": "Well, you know what they say, \"Your digital footprint is just that—digital.\" And let me tell you, sometimes I feel like my own worst enemy on social media. Like last week, I tried to change my password because I was worried someone might hack into my account. But then I accidentally clicked on something and made it way more complicated than necessary. Now I'm stuck trying to remember all these numbers and symbols and letters. It’s like I’m playing a game of hide-and-seek with myself. So yeah, make sure your passwords aren’t too secure—I mean, don’t lock them away where you can't find them!",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 7,
+        "word_count": 104,
+        "in_target_length": false
+      },
+      "generation_ms": 14514.73
+    },
+    {
+      "id": "v03",
+      "category": "held_out",
+      "source_video_id": "zOQLrSi1peE",
+      "query": "Hey Jimmy, can you tell us what Kellogg's admitted to doing with the leftover corn flakes from last year's Thanksgiving?",
+      "answer": "Oh man, that sounds like something out of a Saturday Night Live skit! I mean, we all know how much they love to turn their cereal into various products... but this is a new one. They admitted to using leftover Corn Flakes to make birdseed during the holiday season. So basically, they're taking your uneaten Corn Flakes and turning 'em into little thanksgivings for birds everywhere. Talk about giving back to nature while also saving on production costs. It’s like they’re saying, “We’ll take our share of the leftovers, and we’ll give thanks by feeding the birds.” Pretty clever, huh?",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 8,
+        "word_count": 100,
+        "in_target_length": false
+      },
+      "generation_ms": 14253.28
+    },
+    {
+      "id": "v04",
+      "category": "held_out",
+      "source_video_id": "zOQLrSi1peE",
+      "query": "Jimmy, tell us why the Christmas tree's operatic performance is a \"merry\" disaster.",
+      "answer": "Well, I've got some exciting news for you all! Last night, my family decided to take our Christmas tree out of storage and put it up, but instead of just putting it on the stand, we thought... what better way than to make it an opera? So, we dressed the tree in tinsel costumes, gave it a little wig, and had it perform an aria about pine needles falling off. It was a real \"merry\" disaster because every time the tree would sing its line, half of the branches would fall off, making the whole room look like a snowstorm inside. But hey, at least now we know not to have trees that can sing next year—unless they're really good at falling down.",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 6,
+        "word_count": 123,
+        "in_target_length": true
+      },
+      "generation_ms": 16657.28
+    },
+    {
+      "id": "v05",
+      "category": "held_out",
+      "source_video_id": "dku-9J0KxTM",
+      "query": "Jimmy, why do some candy companies feel the need to roast each other with brutal honesty in their ads?",
+      "answer": "Well, I think it’s because when you’re selling something that tastes so good, sometimes you have to remind people of all its great qualities by tearing down your competition a little bit. It’s like when you tell someone how amazing your new girlfriend is, but then you also say she has one bad habit—because secretly, you want everyone else to know just how perfect she really is! And let’s be real, who doesn’t love a good underdog story where our hero candy wins over the world with its superior taste and fun marketing? It makes us feel better about ourselves while we enjoy our sweet treats. So, sure, they might sound mean, but at least they make us laugh and crave their candy more than ever before.",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 5,
+        "word_count": 127,
+        "in_target_length": true
+      },
+      "generation_ms": 16425.5
+    }
+  ]
+}

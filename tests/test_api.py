@@ -118,3 +118,40 @@ def test_generate_response_error():
         assert resp.status_code == 502
     finally:
         app.dependency_overrides.clear()
+
+
+def test_serve_ui_returns_html():
+    client = TestClient(app)
+    resp = client.get("/")
+    assert resp.status_code == 200
+    assert "Jimmy Fallon LLM Twin" in resp.text
+
+
+def test_submit_feedback_records_valid_rating():
+    client = TestClient(app)
+    resp = client.post(
+        "/feedback",
+        json={
+            "query": "coffee",
+            "answer": "Here is a joke.",
+            "model": "fake-model",
+            "rating": "up",
+            "latency_ms": 120.5,
+        },
+    )
+    assert resp.status_code == 200
+    assert resp.json() == {"status": "recorded"}
+
+
+def test_submit_feedback_rejects_invalid_rating():
+    client = TestClient(app)
+    resp = client.post(
+        "/feedback",
+        json={
+            "query": "coffee",
+            "answer": "Here is a joke.",
+            "model": "fake-model",
+            "rating": "meh",
+        },
+    )
+    assert resp.status_code == 422

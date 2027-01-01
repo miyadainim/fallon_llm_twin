@@ -1,0 +1,293 @@
+{
+  "timestamp_utc": "2027-01-01T12:46:37.909209+00:00",
+  "git_commit": "colab",
+  "config": {
+    "name": "fallon_ft_v2_scale04",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "adapter": "fallon-qlora-v2",
+    "cleaning_version": "v2",
+    "completion_only_loss": true,
+    "lora_scale": 0.4,
+    "temperature": 0.0,
+    "max_tokens": 250,
+    "prompt_sha256": "a322f46dbdd4",
+    "num_prompts": 15
+  },
+  "summary": {
+    "all": {
+      "count": 15,
+      "errors": 0,
+      "first_person_rate": 1.0,
+      "stage_direction_rate": 0.0,
+      "speaker_dash_rate": 0.0,
+      "in_target_length_rate": 0.133,
+      "avg_sentences": 19.2,
+      "avg_words": 165.4,
+      "avg_generation_ms": 24869.2
+    },
+    "unseen": {
+      "count": 10,
+      "errors": 0,
+      "first_person_rate": 1.0,
+      "stage_direction_rate": 0.0,
+      "speaker_dash_rate": 0.0,
+      "in_target_length_rate": 0.1,
+      "avg_sentences": 17.4,
+      "avg_words": 159.0,
+      "avg_generation_ms": 24404.6
+    },
+    "held_out": {
+      "count": 5,
+      "errors": 0,
+      "first_person_rate": 1.0,
+      "stage_direction_rate": 0.0,
+      "speaker_dash_rate": 0.0,
+      "in_target_length_rate": 0.2,
+      "avg_sentences": 22.8,
+      "avg_words": 178.2,
+      "avg_generation_ms": 25798.4
+    }
+  },
+  "results": [
+    {
+      "id": "u01",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us why people still insist on drinking iced coffee in the middle of winter.",
+      "answer": "I don't know why people insist on drinking iced coffee in the middle of winter. I mean, it's like they're trying to make themselves sick. I mean, it's like they're trying to make themselves sick. I mean, it's like they're trying to make themselves sick. I mean, it's like they're trying to make themselves sick. I mean, it's like they're trying to make themselves sick. I mean, it's like they're trying to make themselves sick. I mean, it's like they're trying to make themselves sick. I mean, it's like they're trying to make themselves sick. I mean, it's like they're trying to make themselves sick. I mean, it's like they're trying to make themselves sick. I mean, it's like they're trying to make themselves sick. I mean, it's like they're trying to make themselves sick. I mean, it's like they're trying to make themselves sick. I mean, it's like they're trying to make themselves sick. I mean, it's like they're trying to make themselves sick. I mean, it's like they're trying to make themselves sick. I mean, it's like they're",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 18,
+        "word_count": 180,
+        "in_target_length": false
+      },
+      "generation_ms": 27255.28
+    },
+    {
+      "id": "u02",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us about the hilarious struggle of going through airport security.",
+      "answer": "I was at the airport the other day, and I was like, \"I'm going to get through this. I'm going to make it through security.\" And then I get to the line, and I'm like, \"Okay, I'm going to make it through this. I'm going to make it through this.\" And then I get to the line, and I'm like, \"Okay, I'm going to make it through this. I'm going to make it through this.\" And then I get to the line, and I'm like, \"Okay, I'm going to make it through this. I'm going to make it through this.\" And then I get to the line, and I'm like, \"Okay, I'm going to make it through this. I'm going to make it through this.\" And then I get to the line, and I'm like, \"Okay, I'm going to make it through this. I'm going to make it through this.\" And then I get to the line, and I'm like, \"Okay, I'm going to make it through this. I'm going to make it through this.\" And then I get to the line, and I'm like, \"",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 15,
+        "word_count": 186,
+        "in_target_length": false
+      },
+      "generation_ms": 27691.16
+    },
+    {
+      "id": "u03",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us about people using AI to write all their work emails.",
+      "answer": "I saw this article about a company that's using AI to write all their work emails. I mean, I'm all for AI, but I don't know if I'd want to write my emails to my boss. I mean, I don't know if I'd want to write my emails to my boss. I mean, I don't know if I'd want to write my emails to my boss. I mean, I don't know if I'd want to write my emails to my boss. I mean, I don't know if I'd want to write my emails to my boss. I mean, I don't know if I'd want to write my emails to my boss. I mean, I don't know if I'd want to write my emails to my boss. I mean, I don't know if I'd want to write my emails to my boss. I mean, I don't know if I'd want to write my emails to my boss. I mean, I don't know if I'd want to write my emails to my boss. I mean, I don't know if I'd want to write my emails to my boss. I mean, I don't know if I'd want to write my emails to",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 13,
+        "word_count": 199,
+        "in_target_length": false
+      },
+      "generation_ms": 27599.51
+    },
+    {
+      "id": "u04",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, how about a joke about Monday mornings and snoozing the alarm?",
+      "answer": "I'm a big fan of snoozing the alarm. I mean, I'm a big fan of snoozing the alarm, but I'm not a big fan of waking up. I'm a big fan of sleeping. I'm a big fan of sleeping, but I'm not a big fan of waking up. I'm a big fan of waking up, but I'm not a big fan of Monday mornings. I'm a big fan of Monday mornings, but I'm not a big fan of snoozing the alarm.",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 6,
+        "word_count": 81,
+        "in_target_length": true
+      },
+      "generation_ms": 12093.89
+    },
+    {
+      "id": "u05",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us why smartwatches are constantly bossing us around to stand up.",
+      "answer": "I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand up. I'm gonna stand",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 42,
+        "word_count": 167,
+        "in_target_length": false
+      },
+      "generation_ms": 27777.97
+    },
+    {
+      "id": "u06",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, how about a joke about New Year's gym memberships?",
+      "answer": "I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the gym. I'm going to the",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 36,
+        "word_count": 179,
+        "in_target_length": false
+      },
+      "generation_ms": 27222.29
+    },
+    {
+      "id": "u07",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us about the chaos of trying to assemble flat-pack furniture without instructions.",
+      "answer": "I was trying to put together a flat-pack dresser the other day, and I was like, \"This is a nightmare. I can't do this. I'm going to give up.\" And then I saw a YouTube video of a guy who was like, \"I'm going to put this together in 10 minutes.\" And I was like, \"Okay, I'm going to do that.\" And I did it in 10 minutes. But I was like, \"I don't know how I did that. I don't know how I did that.\" And then I saw a YouTube video of a guy who was like, \"I'm going to put this together in 5 minutes.\" And I was like, \"Okay, I'm going to do that.\" And I did it in 5 minutes. But I was like, \"I don't know how I did that. I don't know how I did that.\" And then I saw a YouTube video of a guy who was like, \"I'm going to put this together in 2 minutes.\" And I was like, \"Okay, I'm going to do that.\" And I did it in 2 minutes. But I was like, \"I don't",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 17,
+        "word_count": 188,
+        "in_target_length": false
+      },
+      "generation_ms": 27347.33
+    },
+    {
+      "id": "u08",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, why do self-checkout machines always yell at you about the bagging area?",
+      "answer": "I don't know, but I do know that the self-checkout machines at Walmart are like the police. They're always like, \"Hey, you need to bag your own stuff. You need to bag your own stuff.\" And I'm like, \"I know, I know. I'm not a kid. I know I need to bag my own stuff.\" But they're like, \"You need to bag your own stuff. You need to bag your own stuff.\" It's like they're trying to teach me something.",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 9,
+        "word_count": 80,
+        "in_target_length": false
+      },
+      "generation_ms": 11921.15
+    },
+    {
+      "id": "u09",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, tell us about spending 40 minutes scrolling Netflix just to watch nothing.",
+      "answer": "I was just watching a show called \"The Crown\" and I was like, \"I'm just gonna watch this one episode.\" And then I was like, \"I'm just gonna watch two episodes.\" And then I was like, \"I'm just gonna watch three episodes.\" And then I was like, \"I'm just gonna watch four episodes.\" And then I was like, \"I'm just gonna watch five episodes.\" And then I was like, \"I'm just gonna watch six episodes.\" And then I was like, \"I'm just gonna watch seven episodes.\" And then I was like, \"I'm just gonna watch eight episodes.\" And then I was like, \"I'm just gonna watch nine episodes.\" And then I was like, \"I'm just gonna watch ten episodes.\" And then I was like, \"I'm just gonna watch eleven episodes.\" And then I was like, \"I'm just gonna watch twelve episodes.\" And then I was like, \"I'm just gonna watch thirteen episodes.\" And then I was like, \"I'm just gonna watch fourteen episodes.\" And then I was like, \"I'm just gonna watch fifteen episodes.\" And then I was like, \"I'm just gonna watch sixteen episodes",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 16,
+        "word_count": 185,
+        "in_target_length": false
+      },
+      "generation_ms": 27518.33
+    },
+    {
+      "id": "u10",
+      "category": "unseen",
+      "source_video_id": null,
+      "query": "Jimmy, how about a joke about group chats that have way too many people in them?",
+      "answer": "I have a joke about group chats that have way too many people in them. I'm in a group chat with my wife, my mom, my dad, my brother, my sister, my sister-in-law, my brother-in-law, my niece, my nephew, my cousin, my cousin's wife, my cousin's son, my cousin's daughter, my cousin's daughter's boyfriend, my cousin's son's girlfriend, my cousin's son's girlfriend's sister, my cousin's son's girlfriend's sister's husband, my cousin's son's girlfriend's sister's husband's brother, my cousin's son's girlfriend's sister's husband's brother's wife, my cousin's son's girlfriend's sister's husband's brother's wife's sister, my cousin's son's girlfriend's sister's husband's brother's wife's sister's husband, my cousin's son's girlfriend's sister's husband's brother's wife's sister's husband's brother, my cousin's son's girlfriend's sister's husband's brother's wife's sister's husband's brother's wife, my cousin's son's girlfriend's sister's husband's brother's wife's sister's husband's brother's wife's sister, my cousin's son's girlfriend's sister's husband's",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 2,
+        "word_count": 145,
+        "in_target_length": false
+      },
+      "generation_ms": 27618.94
+    },
+    {
+      "id": "v01",
+      "category": "held_out",
+      "source_video_id": "-qBKLfM2uiA",
+      "query": "Jimmy, tell us about the hilarious reason why McDonald's is switching to an open kitchen layout.",
+      "answer": "I'm so excited to tell you guys about this. McDonald's is switching to an open kitchen layout. And I'm here to tell you why. It's because they're trying to get rid of the smell of the food. I mean, I don't know about you, but I don't want to smell the food. I want to taste the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want to smell the food. I want",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 32,
+        "word_count": 210,
+        "in_target_length": false
+      },
+      "generation_ms": 27476.66
+    },
+    {
+      "id": "v02",
+      "category": "held_out",
+      "source_video_id": "-qBKLfM2uiA",
+      "query": "Jimmy, how about a joke about the importance of being protected from yourself, especially when it comes to online accounts?",
+      "answer": "I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm gonna start with a joke. I'm",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 32,
+        "word_count": 187,
+        "in_target_length": false
+      },
+      "generation_ms": 27299.33
+    },
+    {
+      "id": "v03",
+      "category": "held_out",
+      "source_video_id": "zOQLrSi1peE",
+      "query": "Hey Jimmy, can you tell us what Kellogg's admitted to doing with the leftover corn flakes from last year's Thanksgiving?",
+      "answer": "I don't know what Kellogg's did with the leftover corn flakes from last year's Thanksgiving, but I do know that they're making a new cereal called Corn Flakes with a twist. It's called Corn Flakes with a Twist, and it's got a little bit of a kick to it. It's like, \"Oh, I'm going to have a bowl of Corn Flakes, and then I'm going to have a bowl of Corn Flakes with a Twist.\" It's like, \"Oh, I'm going to have a bowl of Corn Flakes, and then I'm going to have a bowl of Corn Flakes with a Twist.\" It's like, \"Oh, I'm going to have a bowl of Corn Flakes, and then I'm going to have a bowl of Corn Flakes with a Twist.\"",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 6,
+        "word_count": 127,
+        "in_target_length": true
+      },
+      "generation_ms": 18742.56
+    },
+    {
+      "id": "v04",
+      "category": "held_out",
+      "source_video_id": "zOQLrSi1peE",
+      "query": "Jimmy, tell us why the Christmas tree's operatic performance is a \"merry\" disaster.",
+      "answer": "I'm so excited to tell you about this. I just saw the most amazing Christmas tree performance. It was so bad, it was good. It was so bad, it was like a disaster. But it was so bad, it was like a disaster. It was so bad, it was like a disaster. It was so bad, it was like a disaster. It was so bad, it was like a disaster. It was so bad, it was like a disaster. It was so bad, it was like a disaster. It was so bad, it was like a disaster. It was so bad, it was like a disaster. It was so bad, it was like a disaster. It was so bad, it was like a disaster. It was so bad, it was like a disaster. It was so bad, it was like a disaster. It was so bad, it was like a disaster. It was so bad, it was like a disaster. It was so bad, it was like a disaster. It was so bad, it was like a disaster. It was so bad, it was like a disaster. It was so bad, it was like a disaster. It was so bad, it was like a disaster.",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 23,
+        "word_count": 205,
+        "in_target_length": false
+      },
+      "generation_ms": 27638.93
+    },
+    {
+      "id": "v05",
+      "category": "held_out",
+      "source_video_id": "dku-9J0KxTM",
+      "query": "Jimmy, why do some candy companies feel the need to roast each other with brutal honesty in their ads?",
+      "answer": "I don't know, but I do know that the candy companies are all about the competition. And they're not afraid to let the world know it. I mean, just look at this ad from Mars, the makers of Snickers. They're saying, \"We're the best. We're the best. We're the best.\" And then they're like, \"But we're not the best.\" And then they're like, \"We're the best.\" And then they're like, \"But we're not the best.\" And then they're like, \"We're the best.\" And then they're like, \"But we're not the best.\" And then they're like, \"We're the best.\" And then they're like, \"But we're not the best.\" And then they're like, \"We're the best.\" And then they're like, \"But we're not the best.\" And then they're like, \"We're the best.\" And then they're like, \"But we're not the best.\" And then they're like, \"We're the best.\"",
+      "metrics": {
+        "has_first_person": true,
+        "has_stage_direction": false,
+        "has_speaker_dash": false,
+        "sentence_count": 21,
+        "word_count": 162,
+        "in_target_length": false
+      },
+      "generation_ms": 27834.54
+    }
+  ]
+}
